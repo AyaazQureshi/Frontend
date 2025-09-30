@@ -1,0 +1,32 @@
+.wrapper{
+    width: 2000px;
+    height: 1000px;
+    background-color: yellow;
+
+}
+#tag1{
+    position: fixed;
+    top: 0px;
+}
+#tag2{
+    position: fixed;
+    bottom: 0px;
+}
+#tag3{
+    position: fixed;
+    right: 0px;
+}
+#tag4{
+    position: fixed;
+   
+}
+#tag5{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   height: 100vh;
+ 
+}
+
+
+
